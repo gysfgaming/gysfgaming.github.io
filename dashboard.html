@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Dashboard — Dashboarder</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@700;800&family=Outfit:wght@300;400;500;600&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600&family=Nunito:wght@300;400;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Roboto+Mono:wght@300;400;500&family=Raleway:wght@300;400;600;700&family=Josefin+Sans:wght@300;400;600;700&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;background:#000;font-family:Outfit,sans-serif}
+#d{position:absolute;overflow:hidden;transform-origin:top left;width:1920px;height:1080px}
+#bl{position:absolute;inset:0;z-index:0;background-image: url("https://picsum.photos/seed/mountains49805/1920/1080"); filter: brightness(0.8); margin: 0px;filter:brightness(0.80)}
+#bo{position:absolute;inset:0;z-index:1;background:#000;opacity:0.00;pointer-events:none}
+@keyframes newsScroll{0%{top:0}100%{top:-50%}}
+</style></head><body>
+<div id="d"><div id="bl"></div><div id="bo"></div>
+<div style="position:absolute;left:0px;top:900px;width:560px;height:180px;border-radius:24px;background:rgba(0,0,0,0.25);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.1);color:#ffffff;font-family:'Outfit',sans-serif;overflow:hidden;z-index:10" data-w='{"type":"clock","cfg":{"fs":76,"f24":false,"sec":true,"date":true,"tz":"local"},"sty":{"txCol":"#ffffff","fontFamily":"&apos;Outfit&apos;,sans-serif","fontSize":14,"accentCol":"#7c6fff","h":180,"w":560}}'><div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px;overflow:hidden;color:#ffffff;font-family:'Outfit',sans-serif;transform:none;transform-origin:center center;clip-path:none"><div style="font-family:'Outfit',sans-serif;font-weight:700;font-size:76px;color:#ffffff;letter-spacing:-1px;line-height:1;text-align:center">10:44:25 PM</div><div style="font-family:'Outfit',sans-serif;font-size:17px;color:#ffffff;opacity:.6;margin-top:7px;text-align:center">Friday, December 18</div></div></div>
+<div style="position:absolute;left:0px;top:670px;width:300px;height:230px;border-radius:24px;background:rgba(0,0,0,0.25);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.1);color:#ffffff;font-family:'Outfit',sans-serif;overflow:hidden;z-index:10" data-w='{"type":"weather","cfg":{"loc":"Rutherford College, NC","unit":"F","forecast":true,"forecastDays":5,"tomorrowKey":"","useTomorrow":false,"tomorrowScale":100},"sty":{"txCol":"#ffffff","fontFamily":"&apos;Outfit&apos;,sans-serif","fontSize":14,"accentCol":"#7c6fff","h":230,"w":300}}'><div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px;overflow:hidden;color:#ffffff;font-family:'Outfit',sans-serif;transform:none;transform-origin:center center;clip-path:none"><div style="font-size:30px;margin-bottom:4px">⛅</div><div style="font-family:'Outfit',sans-serif;font-size:46px;font-weight:700;color:#ffffff;line-height:1">72°F</div><div style="font-family:'Outfit',sans-serif;font-size:14px;color:#ffffff;opacity:.65;margin-top:5px">Partly Cloudy</div><div style="font-family:'Outfit',sans-serif;font-size:12px;color:#ffffff;opacity:.4;margin-top:3px">Feels 68° · 55% humidity</div><div style="display:flex;gap:3px;margin-top:10px;width:100%"><div style="flex:1;text-align:center;background:rgba(255,255,255,.06);border-radius:7px;padding:5px 2px"><div style="font-size:8px;opacity:.5;font-family:DM Mono,monospace;color:#ffffff">Mon</div><div style="font-size:13px;margin:2px 0">🌤</div><div style="font-size:9px;color:#ffffff">75°</div><div style="font-size:8px;opacity:.4;color:#ffffff">62°</div></div><div style="flex:1;text-align:center;background:rgba(255,255,255,.06);border-radius:7px;padding:5px 2px"><div style="font-size:8px;opacity:.5;font-family:DM Mono,monospace;color:#ffffff">Tue</div><div style="font-size:13px;margin:2px 0">⛅</div><div style="font-size:9px;color:#ffffff">70°</div><div style="font-size:8px;opacity:.4;color:#ffffff">58°</div></div><div style="flex:1;text-align:center;background:rgba(255,255,255,.06);border-radius:7px;padding:5px 2px"><div style="font-size:8px;opacity:.5;font-family:DM Mono,monospace;color:#ffffff">Wed</div><div style="font-size:13px;margin:2px 0">🌨</div><div style="font-size:9px;color:#ffffff">65°</div><div style="font-size:8px;opacity:.4;color:#ffffff">55°</div></div><div style="flex:1;text-align:center;background:rgba(255,255,255,.06);border-radius:7px;padding:5px 2px"><div style="font-size:8px;opacity:.5;font-family:DM Mono,monospace;color:#ffffff">Thu</div><div style="font-size:13px;margin:2px 0">☀️</div><div style="font-size:9px;color:#ffffff">78°</div><div style="font-size:8px;opacity:.4;color:#ffffff">63°</div></div><div style="flex:1;text-align:center;background:rgba(255,255,255,.06);border-radius:7px;padding:5px 2px"><div style="font-size:8px;opacity:.5;font-family:DM Mono,monospace;color:#ffffff">Fri</div><div style="font-size:13px;margin:2px 0">🌤</div><div style="font-size:9px;color:#ffffff">76°</div><div style="font-size:8px;opacity:.4;color:#ffffff">61°</div></div></div><div style="font-size:9px;color:#ffffff;opacity:.2;margin-top:5px;font-family:DM Mono,monospace">Live on export</div></div></div>
+</div>
+<script>
+// ── Adaptive scaling — responds to resize AND browser zoom ──
+(function(){
+  var CW=1920,CH=1080,d=document.getElementById('d');
+  function fit(){
+    var s=Math.min(window.innerWidth/CW,window.innerHeight/CH);
+    d.style.transform='scale('+s+')';
+    d.style.left=((window.innerWidth-CW*s)/2)+'px';
+    d.style.top=((window.innerHeight-CH*s)/2)+'px';
+  }
+  fit();
+  window.addEventListener('resize',fit);
+  if(window.ResizeObserver)new ResizeObserver(fit).observe(document.body);
+})();
+
+// ── Clocks, Date, World Clock, Countdown ──
+(function(){
+  function tick(){document.querySelectorAll('[data-w]').forEach(function(el){
+    var m=JSON.parse(el.dataset.w),c=m.cfg,s=m.sty,ff=s.fontFamily||'Outfit',col=s.txCol||'#fff',inner=el.children[0];
+    if(!inner)return;
+    if(m.type==='clock'){
+      var n=new Date(),t=n.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit',second:c.sec?'2-digit':undefined,hour12:!c.f24}),dd=n.toLocaleDateString([],{weekday:'long',month:'long',day:'numeric'});
+      inner.innerHTML='<div style="font-family:'+ff+';font-weight:700;font-size:'+c.fs+'px;color:'+col+';letter-spacing:-1px;line-height:1;text-align:center">'+t+'</div>'+(c.date?'<div style="font-family:'+ff+';font-size:'+Math.max(10,Math.round(c.fs*.22))+'px;color:'+col+';opacity:.6;margin-top:7px;text-align:center">'+dd+'</div>':'');
+    }
+    if(m.type==='date'){
+      var n=new Date(),fmts={long:{weekday:'long',month:'long',day:'numeric',year:'numeric'},medium:{month:'long',day:'numeric',year:'numeric'},short:{month:'short',day:'numeric',year:'numeric'},daymonth:{weekday:'long',month:'long',day:'numeric'}};
+      inner.innerHTML='<div style="font-family:'+ff+';font-size:'+c.fs+'px;font-weight:700;color:'+col+';text-align:center;line-height:1.2">'+n.toLocaleDateString([],fmts[c.format]||fmts.long)+'</div>';
+    }
+    if(m.type==='worldclock'){
+      var B=s.fontSize||14;
+      inner.innerHTML=(c.clocks||[]).map(function(cl){var t2;try{t2=new Date().toLocaleTimeString('en-US',{timeZone:cl.tz,hour:'2-digit',minute:'2-digit',hour12:true});}catch(e){t2='--:--';}return'<div style="display:flex;justify-content:space-between;align-items:center;width:100%;margin-bottom:8px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.08)"><div style="font-size:'+B+'px;color:'+col+';opacity:.7">'+cl.label+'</div><div style="font-size:'+B+'px;font-weight:700;color:'+col+'">'+t2+'</div></div>';}).join('');
+    }
+    if(m.type==='countdown'){
+      var target=c.targetDate?new Date(c.targetDate):null;
+      if(!target||isNaN(target)){inner.innerHTML='<div style="opacity:.4;text-align:center">Set target date</div>';return;}
+      var diff=Math.max(0,target-new Date()),days=Math.floor(diff/864e5),hours=Math.floor((diff%864e5)/36e5),mins=Math.floor((diff%36e5)/6e4),secs=Math.floor((diff%6e4)/1e3);
+      var h=s.h||200,sep='<div style="font-size:'+Math.round(h*.15)+'px;font-weight:700;color:'+col+';opacity:.4;padding-bottom:12px">:</div>';
+      function u(v,l){return'<div style="text-align:center;flex:1"><div style="font-size:'+Math.round(h*.18)+'px;font-weight:700;color:'+col+';line-height:1">'+String(v).padStart(2,'0')+'</div><div style="font-size:9px;opacity:.45;color:'+col+';font-family:DM Mono,monospace;margin-top:3px">'+l+'</div></div>';}
+      var parts=[];
+      if(c.showDays)parts.push(u(days,'DAYS'));
+      if(c.showHours){if(parts.length)parts.push(sep);parts.push(u(hours,'HRS'));}
+      if(c.showMins){if(parts.length)parts.push(sep);parts.push(u(mins,'MIN'));}
+      if(c.showSecs){if(parts.length)parts.push(sep);parts.push(u(secs,'SEC'));}
+      inner.innerHTML='<div style="font-size:'+(s.fontSize||12)+'px;color:'+col+';opacity:.55;margin-bottom:8px;text-align:center">'+c.label+'</div><div style="display:flex;align-items:center;justify-content:center;gap:4px;width:100%">'+parts.join('')+'</div>';
+    }
+  });}
+  tick();setInterval(tick,1000);
+})();
+
+// ── Weather — Open-Meteo (free, no key) ──
+(function(){
+  var els=[];document.querySelectorAll('[data-w]').forEach(function(el){var m=JSON.parse(el.dataset.w);if(m.type==='weather')els.push({el:el,m:m});});
+  if(!els.length)return;
+  var IC=['☀️','🌤','⛅','🌥','🌦','🌧','🌨','⛈','🌩','🌫'],DC=['Clear','Mostly Clear','Partly Cloudy','Overcast','Drizzle','Rain','Snow','Thunderstorm','Lightning','Foggy'],DY=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  function render(lat,lon){
+    fetch('https://api.open-meteo.com/v1/forecast?latitude='+lat+'&longitude='+lon+'&current_weather=true&hourly=apparent_temperature,relativehumidity_2m&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=auto&temperature_unit=fahrenheit&forecast_days=7')
+    .then(function(r){return r.json();}).then(function(data){
+      var cw=data.current_weather,idx=Math.min(Math.floor(cw.weathercode/10),9),hr=new Date().getHours();
+      var feels=data.hourly&&data.hourly.apparent_temperature?data.hourly.apparent_temperature[hr]:cw.temperature;
+      var hum=data.hourly&&data.hourly.relativehumidity_2m?data.hourly.relativehumidity_2m[hr]:0;
+      var fc=[];if(data.daily){for(var i=1;i<Math.min(8,data.daily.weathercode.length);i++)fc.push({day:DY[new Date(data.daily.time[i]).getDay()],code:data.daily.weathercode[i],hi:data.daily.temperature_2m_max[i],lo:data.daily.temperature_2m_min[i]});}
+      els.forEach(function(wx){
+        var c=wx.m.cfg,s=wx.m.sty,ff=s.fontFamily||'Outfit',col=s.txCol||'#fff',h=s.h||240,B=s.fontSize||14,inner=wx.el.children[0];
+        var temp=c.unit==='C'?Math.round((cw.temperature-32)*5/9):Math.round(cw.temperature);
+        var feelsD=c.unit==='C'?Math.round((feels-32)*5/9):Math.round(feels);
+        var html='<div style="font-size:'+Math.round(h*.13)+'px;margin-bottom:4px">'+IC[idx]+'</div>'
+          +'<div style="font-family:'+ff+';font-size:'+Math.round(h*.2)+'px;font-weight:700;color:'+col+';line-height:1">'+temp+'°'+c.unit+'</div>'
+          +'<div style="font-family:'+ff+';font-size:'+B+'px;color:'+col+';opacity:.65;margin-top:5px">'+DC[idx]+'</div>'
+          +'<div style="font-family:'+ff+';font-size:'+(B-2)+'px;color:'+col+';opacity:.4;margin-top:3px">Feels '+feelsD+'° · '+hum+'% humidity</div>';
+        if(c.forecast&&fc.length){html+='<div style="display:flex;gap:3px;margin-top:10px;width:100%">'+fc.slice(0,c.forecastDays||5).map(function(d){return'<div style="flex:1;text-align:center;background:rgba(255,255,255,.06);border-radius:7px;padding:5px 2px"><div style="font-size:8px;opacity:.5;font-family:DM Mono,monospace;color:'+col+'">'+d.day+'</div><div style="font-size:'+Math.max(12,Math.round(h*.055))+'px;margin:2px 0">'+IC[Math.min(Math.floor(d.code/10),9)]+'</div><div style="font-size:9px;color:'+col+'">'+Math.round(d.hi)+'°</div><div style="font-size:8px;opacity:.4;color:'+col+'">'+Math.round(d.lo)+'°</div></div>';}).join('')+'</div>';}
+        if(inner)inner.innerHTML=html;
+      });
+    }).catch(function(){});
+  }
+  var cfg=els[0].m.cfg;
+  if(cfg.loc&&cfg.loc.trim()){fetch('https://geocoding-api.open-meteo.com/v1/search?name='+encodeURIComponent(cfg.loc)+'&count=1').then(function(r){return r.json();}).then(function(d){if(d.results&&d.results[0])render(d.results[0].latitude,d.results[0].longitude);});}
+  else if(navigator.geolocation){navigator.geolocation.getCurrentPosition(function(p){render(p.coords.latitude,p.coords.longitude);},function(){});}
+})();
+
+// ── Stocks ──
+(function(){
+  document.querySelectorAll('[data-w]').forEach(function(el){
+    var m=JSON.parse(el.dataset.w);if(m.type!=='stocks')return;
+    var syms=(m.cfg.symbols||'').split(',').map(function(s){return s.trim();}).filter(Boolean);
+    if(!syms.length)return;
+    var s=m.sty,ff=s.fontFamily||'Outfit',col=s.txCol||'#fff',B=s.fontSize||14,inner=el.children[0];
+    var res={},done=0;
+    syms.forEach(function(sym){
+      fetch('https://query1.finance.yahoo.com/v8/finance/chart/'+sym+'?interval=1d&range=1d')
+      .then(function(r){return r.json();}).then(function(d){var meta=d.chart&&d.chart.result&&d.chart.result[0]&&d.chart.result[0].meta;if(meta){var p=meta.regularMarketPrice,pr=meta.chartPreviousClose,ch=p-pr;res[sym]={p:p,ch:ch,pct:ch/pr*100};}}).catch(function(){})
+      .finally(function(){
+        if(++done===syms.length&&inner){
+          inner.innerHTML='<div style="font-family:DM Mono,monospace;font-size:9px;color:'+col+';opacity:.35;margin-bottom:8px;width:100%">LIVE STOCKS</div>'
+            +syms.map(function(sym){var d=res[sym]||{p:0,ch:0,pct:0},up=d.ch>=0;return'<div style="display:flex;align-items:center;justify-content:space-between;width:100%;margin-bottom:8px;padding:6px 8px;background:rgba(255,255,255,.04);border-radius:7px"><div style="font-family:'+ff+';font-size:'+B+'px;font-weight:700;color:'+col+'">'+sym+'</div><div style="text-align:right"><div style="font-family:'+ff+';font-size:'+B+'px;font-weight:600;color:'+col+'">$'+d.p.toFixed(2)+'</div><div style="font-size:10px;color:'+(up?'#20d4a0':'#f43f5e')+';">'+(up?'+':'')+d.ch.toFixed(2)+' ('+(up?'+':'')+d.pct.toFixed(2)+'%)</div></div></div>';}).join('');
+        }
+      });
+    });
+  });
+})();
+
+// ── RSS News ──
+(function(){
+  document.querySelectorAll('[data-w]').forEach(function(el){
+    var m=JSON.parse(el.dataset.w);if(m.type!=='news')return;
+    var c=m.cfg,s=m.sty,inner=el.children[0];if(!c.url||!inner)return;
+    var ff=s.fontFamily||'Outfit',col=s.txCol||'#fff',B=s.fontSize||14;
+    fetch('https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent(c.url)+'&count='+(c.maxn||10))
+    .then(function(r){return r.json();}).then(function(d){
+      if(!d.items)return;
+      var hdr='<div style="font-family:'+ff+';font-size:'+B+'px;font-weight:700;color:'+col+';margin-bottom:10px;padding-bottom:7px;border-bottom:1px solid rgba(255,255,255,.1);width:100%;flex-shrink:0">'+c.label+'</div>';
+      var rows=d.items.slice(0,c.maxn||10).map(function(i){return'<div style="margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.05);flex-shrink:0"><div style="font-family:'+ff+';font-size:'+B+'px;font-weight:600;color:'+col+';line-height:1.45">'+(i.title||'').substring(0,100)+'</div><div style="font-size:9px;opacity:.3;font-family:DM Mono,monospace;margin-top:3px">'+d.feed.title+'</div></div>';}).join('');
+      if(c.scroll){inner.innerHTML=hdr+'<div style="flex:1;overflow:hidden;position:relative;width:100%"><div style="position:absolute;width:100%;animation:newsScroll '+(c.maxn||5)*4+'s linear infinite">'+rows+rows+'</div></div>';}
+      else inner.innerHTML=hdr+rows;
+    }).catch(function(){});
+  });
+})();
+
+// ── To-Do / Tasks ──
+(function(){
+  document.querySelectorAll('[data-w]').forEach(function(el){
+    var m=JSON.parse(el.dataset.w);if(m.type!=='todo')return;
+    var c=m.cfg,s=m.sty,inner=el.children[0];if(!inner)return;
+    var ff=s.fontFamily||'Outfit',col=s.txCol||'#fff',acc=s.accentCol||'#7c6fff',B=s.fontSize||14;
+    function renderTodo(){
+      var items=c.items||[],done=c.completedItems||[],h=parseInt(el.style.height)||300;
+      var hdr='<div style="font-family:'+ff+';font-size:'+B+'px;font-weight:700;color:'+col+';margin-bottom:10px;padding-bottom:7px;border-bottom:1px solid rgba(255,255,255,.1);width:100%;display:flex;align-items:center;justify-content:space-between;flex-shrink:0"><span>'+(c.title||'To Do')+'</span><span style="font-size:9px;opacity:.4;font-family:DM Mono,monospace">'+items.length+' tasks</span></div>';
+      var rowFn=function(it,i){var isDone=done.indexOf(i)>=0;return'<div style="display:flex;align-items:center;gap:10px;margin-bottom:9px;width:100%;flex-shrink:0"><div style="width:16px;height:16px;border:2px solid '+acc+';border-radius:5px;flex-shrink:0;background:'+(isDone?acc:'transparent')+';display:flex;align-items:center;justify-content:center">'+(isDone?'<span style="color:#fff;font-size:10px;line-height:1">✓</span>':'')+'</div><span style="font-family:'+ff+';font-size:'+B+'px;color:'+col+';'+(isDone?'text-decoration:line-through;opacity:.4':'')+'">'+it+'</span></div>';};
+      if(c.scroll&&items.length){var dur=items.length*3;inner.innerHTML=hdr+'<div style="flex:1;overflow:hidden;position:relative;width:100%"><div style="position:absolute;width:100%;animation:newsScroll '+dur+'s linear infinite">'+items.map(rowFn).join('')+items.map(rowFn).join('')+'</div></div>';}
+      else{var maxI=Math.max(2,Math.floor((h-70)/42));inner.innerHTML=hdr+items.slice(0,maxI).map(rowFn).join('');}
+    }
+    if(c.gTasksToken){
+      fetch('https://www.googleapis.com/tasks/v1/users/@me/lists',{headers:{Authorization:'Bearer '+c.gTasksToken}})
+      .then(function(r){if(!r.ok)throw new Error('expired');return r.json();})
+      .then(function(d){var lid=(d.items&&d.items[0]&&d.items[0].id)||'@default';return fetch('https://www.googleapis.com/tasks/v1/lists/'+lid+'/tasks?showCompleted=false&maxResults=30',{headers:{Authorization:'Bearer '+c.gTasksToken}});})
+      .then(function(r){return r.json();}).then(function(d){if(d.items){c.items=d.items.filter(function(t){return t.title;}).map(function(t){return t.title;});c.completedItems=[];}renderTodo();})
+      .catch(function(){renderTodo();});
+    } else renderTodo();
+  });
+})();
+
+// ── Quotes (auto-rotating) ──
+(function(){
+  var FB={inspiring:['The best way to predict the future is to create it.||Peter Drucker','In the middle of every difficulty lies opportunity.||Albert Einstein','It does not matter how slowly you go as long as you do not stop.||Confucius','The only way to do great work is to love what you do.||Steve Jobs','Strive not to be a success, but rather to be of value.||Albert Einstein'],technology:['Any sufficiently advanced technology is indistinguishable from magic.||Arthur C. Clarke','The best way to predict the future is to invent it.||Alan Kay','Software is eating the world.||Marc Andreessen','Talk is cheap. Show me the code.||Linus Torvalds','Innovation distinguishes between a leader and a follower.||Steve Jobs'],humor:['I am so clever that sometimes I do not understand a single word of what I am saying.||Oscar Wilde','The trouble with having an open mind is that people keep coming along and putting things in it.||Terry Pratchett','Before you judge someone, walk a mile in their shoes. After that, who cares?||Billy Connolly'],joke:['Why do programmers prefer dark mode? Because light attracts bugs.||','Why did the developer go broke? He used up all his cache.||','A SQL query walks into a bar, walks up to two tables and asks: Can I join you?||','Why do Java developers wear glasses? Because they do not C#.||']};
+  document.querySelectorAll('[data-w]').forEach(function(el){
+    var m=JSON.parse(el.dataset.w);if(m.type!=='quote')return;
+    var c=m.cfg,s=m.sty,ff=s.fontFamily||'Outfit',col=s.txCol||'#fff',B=s.fontSize||14,h=s.h||200,inner=el.children[0];
+    if(!inner)return;
+    var idx=0;
+    function set(q,a){var bigQ=Math.max(B*2,Math.round(h*.15));inner.innerHTML='<div style="font-size:'+bigQ+'px;opacity:.15;color:'+col+';line-height:1;font-family:'+ff+';margin-bottom:4px">"</div><div style="font-family:'+ff+';font-size:'+B+'px;color:'+col+';text-align:center;line-height:1.7;font-style:italic;padding:0 8px">'+q+'</div>'+(a?'<div style="font-family:DM Mono,monospace;font-size:'+(B-3)+'px;color:'+col+';opacity:.35;margin-top:8px">— '+a+'</div>':'');}
+    async function next(){
+      if(c.category==='single'){set(c.q||'The best way to predict the future is to create it.',c.author||'');return;}
+      if(c.category==='custom'){var p=c.customPool||[];if(!p.length)return;var it=(p[idx%p.length]||'').split('||');set(it[0]||'',it[1]||'');idx++;return;}
+      if(c.category==='joke'){try{var r=await fetch('https://v2.jokeapi.dev/joke/Any?type=single');var d=await r.json();if(d.joke){set(d.joke,'');idx++;return;}}catch(e){}var fb=(FB.joke[idx%FB.joke.length]||'').split('||');set(fb[0],'');idx++;return;}
+      var tagMap={inspiring:'inspirational',technology:'technology',humor:'humor'};
+      try{var r=await fetch('https://api.quotable.io/quotes/random?tags='+(tagMap[c.category]||'inspirational')+'&limit=1');var d=await r.json();if(d&&d[0]){set(d[0].content,d[0].author);return;}}catch(e){}
+      var pool=FB[c.category]||FB.inspiring;var it=(pool[idx%pool.length]||'').split('||');set(it[0]||'',it[1]||'');idx++;
+    }
+    next();
+    if(c.category!=='single')setInterval(next,(c.interval||30)*1000);
+  });
+})();
+</script></body></html>
